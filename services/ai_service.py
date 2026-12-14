@@ -24,7 +24,7 @@ def ollama_url() -> str:
 
 
 def ollama_model() -> str:
-    return os.getenv("OLLAMA_MODEL", "llama3.1:8b")
+    return os.getenv("OLLAMA_MODEL", "dolphin-mistral:latest")
 
 
 def ollama_timeout() -> int:
